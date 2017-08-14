@@ -11,7 +11,7 @@
 
 ***
 
-<table width="100%" border="1px">
+<table border="1px">
 	<tr>
 		<th width="1%"><a name="OnWardenDeath">OnWardenDeath</a></th>
 	</tr>
@@ -19,10 +19,10 @@
 		<td style="text-align:center;"><sub><p align="center">Called when the current warden dies.</p></sub></td>
 	</tr>
 	<tr>
-		<td width="50%"><b><sub>Parameters</sub></b><br>
+		<td><b><sub>Parameters</sub></b><br>
 		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
 		</td>
-		<td width="50%">
+		<td>
 		<b><sub>Returns</sub></b><br>
 		&nbsp;&nbsp;&nbsp;&nbsp;True if successful.
 		</td>
