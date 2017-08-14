@@ -13,7 +13,7 @@
 
 <table border="1px">
 	<tr>
-		<th><a name="OnWardenDeath">OnWardenDeath</a></th>
+		<th width="1%"><a name="OnWardenDeath">OnWardenDeath</a></th>
 	</tr>
 	<tr>
 		<td style="text-align:center;"><sub><p align="center">Called when the current warden dies.</p></sub></td>
