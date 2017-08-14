@@ -22,10 +22,6 @@
 		<td><b><sub>Parameters</sub></b><br>
 		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
 		</td>
-		<td>
-		<b><sub>Returns</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;True if successful.
-		</td>
 	</tr>
 	<tr>
 		<td></td>
