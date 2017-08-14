@@ -19,9 +19,11 @@
 		<td style="text-align:center;"><sub><p align="center">Called when the current warden dies.</p></sub></td>
 	</tr>
 	<tr>
-		<td><b>Parameters</b></td>
+		<td><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
+		</td>
 	</tr>
 	<tr>
-		<td><kbd>CLIENT</kbd> - Client index<br></td>
+		<td></td>
 	</tr>
 </table>
