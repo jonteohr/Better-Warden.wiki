@@ -21,4 +21,7 @@
 	<tr>
 		<td><b>Parameters</b></td>
 	</tr>
+	<tr>
+		<td><kbd>CLIENT</kbd> - Client index<br></td>
+	</tr>
 </table>
