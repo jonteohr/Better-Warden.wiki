@@ -1,0 +1,1 @@
+[Main Repo](https://github.com/condolent/Better-Warden) | [Releases](https://github.com/condolent/Better-Warden/releases) | [AlliedModders](https://forums.alliedmods.net/)
