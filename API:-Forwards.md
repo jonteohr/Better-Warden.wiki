@@ -19,6 +19,6 @@
 		<td>Called when the current warden dies.</td>
 	</tr>
 	<tr>
-		<td>**Parameters**</td>
+		<td><b>Parameters</b></td>
 	</tr>
 </table>
