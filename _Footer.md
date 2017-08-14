@@ -1,1 +1,1 @@
-[Main Repo](https://github.com/condolent/Better-Warden) | [Releases](https://github.com/condolent/Better-Warden/releases) | [AlliedModders](https://forums.alliedmods.net/)
+BetterWarden [&copy;](https://github.com/condolent/Better-Warden/blob/master/LICENSE) **Jonathan Öhrström**, built with contributions by developers!
