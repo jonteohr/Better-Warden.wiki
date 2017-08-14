@@ -1,0 +1,10 @@
+# Forwards
+* [OnWardenDeath](#OnWardenDeath)
+* [OnWardenCreated](#OnWardenCreated)
+* [OnWardenDisconnect](#OnWardenDisconnect)
+* [OnWardenRetire](#OnWardenRetire)
+* [OnAdminRemoveWarden](#OnAdminRemoveWarden)
+* [OnCMenuOpened](#OnCMenuOpened)
+* [OnEventDayCreated](#OnEventDayCreated)
+* [OnEventDayAborted](#OnEventDayAborted)
+* [OnHnsOver](#OnHnsOver)
