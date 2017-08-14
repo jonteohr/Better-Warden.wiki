@@ -20,6 +20,5 @@
 	</tr>
 	<tr>
 		<td>**Parameters**</td>
-		<td>**Returns**</td>
 	</tr>
 </table>
