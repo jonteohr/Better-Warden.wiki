@@ -23,7 +23,4 @@
 		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
 		</td>
 	</tr>
-	<tr>
-		<td></td>
-	</tr>
 </table>
