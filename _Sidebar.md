@@ -2,7 +2,7 @@
 - [Installation](#)
 - [Compiling](#)
 
-- **API**
-  - [Forwards](https://github.com/condolent/Better-Warden/wiki/API:-Forwards)
-  - [Natives](#)
-  - [Variables](#)
+* **API**
+  * [Forwards](https://github.com/condolent/Better-Warden/wiki/API:-Forwards)
+  * [Natives](#)
+  * [Variables](#)
