@@ -1,4 +1,3 @@
-# Natives
 **betterwarden.inc**
 * [IsClientWarden](#IsClientWarden)
 * [WardenExists](#WardenExists)
