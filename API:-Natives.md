@@ -32,7 +32,7 @@
 		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>int CLIENT</kbd> - Client index
 		</td>
 		<td colspan="1"><b><sub>Returns</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
 		</td>
 	</tr>
 </table>
@@ -40,7 +40,7 @@
 >#### Example
 >```sourcepawn
 >if(IsClientWarden(client)) {
->	return;
+>	return Plugin_Handled;
 >}
 >```
 
@@ -56,15 +56,15 @@
 		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
 		</td>
 		<td colspan="1"><b><sub>Returns</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
 		</td>
 	</tr>
 </table>
 
 >#### Example
 >```sourcepawn
->if(WardenExists) {
->	return;
+>if(WardenExists()) {
+>	return Plugin_Handled;
 >}
 >```
 
@@ -87,7 +87,7 @@
 
 >#### Example
 >```sourcepawn
->int client = -1;
+>int client;
 >public void OnMapStart() {
 >	SetWarden(client);
 >}
@@ -129,7 +129,7 @@
 		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
 		</td>
 		<td colspan="1"><b><sub>Returns</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index of the current warden.
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index of the current warden
 		</td>
 	</tr>
 </table>
@@ -150,10 +150,10 @@
 	</tr>
 	<tr>
 		<td colspan="1"><b><sub>Parameters</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TEAM</kbd> - Team index number.
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TEAM</kbd> - Team index number
 		</td>
 		<td colspan="1"><b><sub>Returns</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>COUNT</kbd> - Number of alive players.
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>COUNT</kbd> - Number of alive players
 		</td>
 	</tr>
 </table>
@@ -162,5 +162,225 @@
 >```sourcepawn
 >public void OnMapStart() {
 >	int team1 = GetTeamAliveClientCount(CS_TEAM_T);
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="IsEventDayActive">IsEventDayActive</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Check if there is a event day currently active.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>if(IsEventDayActive()) {
+>	return Plugin_Handled;
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="IsHnsActive">IsHnsActive</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Check if a Hide and Seek game is running.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>if(IsHnsActive()) {
+>	return Plugin_Handled;
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="IsGravFreedayActive">IsGravFreedayActive</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Check if a Gravity Freeday is running.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>if(IsGravFreedayActive()) {
+>	return Plugin_Handled;
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="IsWarActive">IsWarActive</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Check if a warday is running.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>if(IsWarActive()) {
+>	return Plugin_Handled;
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="IsFreedayActive">IsFreedayActive</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Check if a freeday is running.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>if(IsFreedayActive()) {
+>	return Plugin_Handled;
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="ClientHasFreeday">ClientHasFreeday</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Check if the specified client already has a freeday.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>if(ClientHasFreeday(client)) {
+>	return Plugin_Handled;
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="GiveClientFreeday">GiveClientFreeday</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Give a client a freeday</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>int client;
+>if(WardenExists()) {
+>	GiveClientFreeday(client);
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="RemoveClientFreeday">RemoveClientFreeday</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Remove a client's freeday</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>int client;
+>if(!WardenExists()) {
+>	RemoveClientFreeday(client);
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="SetClientBeacon">SetClientBeacon</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Sets a beacon on a client. Just like the one in the SM Admin Menu.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index<br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>beaconState</kbd> - State of the beacon
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>int client;
+>if(ClientHasFreeday(client)) {
+>	SetClientBeacon(client, true);
 >}
 >```
