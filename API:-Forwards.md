@@ -1,4 +1,3 @@
-# Forwards
 **betterwarden.inc**
 * [OnWardenDeath](#OnWardenDeath)
 * [OnWardenCreated](#OnWardenCreated)
