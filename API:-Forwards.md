@@ -29,7 +29,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnWardenDeath(int client);
 >```
 
@@ -51,7 +51,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnWardenCreated(int client);
 >```
 
@@ -73,7 +73,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnWardenDisconnect(int client);
 >```
 
@@ -95,7 +95,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnWardenRetire(int client);
 >```
 
@@ -118,7 +118,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnAdminRemoveWarden(int client);
 >```
 
@@ -140,7 +140,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnCMenuOpened(int client);
 >```
 
@@ -162,7 +162,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnEventDayCreated();
 >```
 
@@ -184,7 +184,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnEventDayAborted();
 >```
 
@@ -206,6 +206,6 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnHnsOver();
 >```
