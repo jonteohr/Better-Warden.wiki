@@ -28,5 +28,7 @@
 	</tr>
 </table>
 
-### Example
-> `public void OnWardenDeath(int client);`
+>#### Example
+>```
+>public void OnWardenDeath(int client);
+>```
