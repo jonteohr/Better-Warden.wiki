@@ -13,13 +13,16 @@
 
 <table border="1px">
 	<tr>
-		<th width="1%"><a name="OnWardenDeath">OnWardenDeath</a></th>
+		<th colspan="2"><a name="OnWardenDeath">OnWardenDeath</a></th>
 	</tr>
 	<tr>
-		<td style="text-align:center;"><sub><p align="center">Called when the current warden dies.</p></sub></td>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when the current warden dies.</p></sub></td>
 	</tr>
 	<tr>
-		<td><b><sub>Parameters</sub></b><br>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
 		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
 		</td>
 	</tr>
