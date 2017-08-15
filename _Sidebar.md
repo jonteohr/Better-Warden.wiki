@@ -1,5 +1,5 @@
 - [README](https://github.com/condolent/Better-Warden/blob/master/README.md)
-- [Installation](Installation)
+- [Installation](https://github.com/condolent/Better-Warden#installation)
 - [Compiling](Compiling)
 
 * **API**
