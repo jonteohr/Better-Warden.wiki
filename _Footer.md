@@ -1,1 +1,1 @@
-<span title="trst">BetterWarden</span> [&copy;](https://github.com/condolent/Better-Warden/blob/master/LICENSE) **Jonathan Öhrström**, built with contributions by developers!
+<span title="trst"><u>BetterWarden</u></span> [&copy;](https://github.com/condolent/Better-Warden/blob/master/LICENSE) **Jonathan Öhrström**, built with contributions by developers!
