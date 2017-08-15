@@ -121,3 +121,69 @@
 >```
 >public void OnAdminRemoveWarden(int client);
 >```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="OnCMenuOpened">OnCMenuOpened</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when a warden opens the warden menu. Also called when a player becomes a warden if sm_cmenu_auto_open is set to 1.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>int CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```
+>public void OnCMenuOpened(int client);
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="OnEventDayCreated">OnEventDayCreated</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when a event day is created.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```
+>public void OnEventDayCreated();
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="OnEventDayAborted">OnEventDayAborted</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when a event day is aborted.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```
+>public void OnEventDayAborted();
+>```
