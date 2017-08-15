@@ -35,7 +35,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >if(IsClientWarden(client)) {
 >	return;
 >}
@@ -59,7 +59,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >if(WardenExists) {
 >	return;
 >}
@@ -83,7 +83,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >int client = -1;
 >public void OnMapStart() {
 >	SetWarden(client);
@@ -108,7 +108,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnMapEnd {
 >	RemoveWarden();
 >}
@@ -132,7 +132,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnWardenCreated(int client) {
 >	int warden = GetCurrentWarden();
 >}
@@ -156,7 +156,7 @@
 </table>
 
 >#### Example
->```
+>```sourcepawn
 >public void OnMapStart() {
 >	int team1 = GetTeamAliveClientCount(CS_TEAM_T);
 >}
