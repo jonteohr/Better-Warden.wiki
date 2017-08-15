@@ -32,3 +32,25 @@
 >```
 >public void OnWardenDeath(int client);
 >```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="OnWardenCreated">OnWardenCreated</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when a player becomes warden.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>int CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```
+>public void OnWardenCreated(int client);
+>```
