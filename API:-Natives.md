@@ -1,10 +1,13 @@
 # Natives
+**betterwarden.inc**
 * [IsClientWarden](#IsClientWarden)
 * [WardenExists](#WardenExists)
 * [SetWarden](#SetWarden)
 * [RemoveWarden](#RemoveWarden)
 * [GetCurrentWarden](#GetCurrentWarden)
 * [GetTeamAliveClientCount](#GetTeamAliveClientCount)
+
+**cmenu.inc**
 * [IsEventDayActive](#IsEventDayActive)
 * [IsHnsActive](#IsHnsActive)
 * [IsGravFreedayActive](#IsGravFreedayActive)
