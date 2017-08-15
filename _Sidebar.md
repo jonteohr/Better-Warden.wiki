@@ -3,6 +3,6 @@
 - [Compiling](#)
 
 * **API**
-  * [Forwards](API-Forwards)
-  * [Natives](#)
-  * [Variables](#)
+  * [Forwards](https://github.com/condolent/Better-Warden/wiki/API:-Forwards)
+  * [Natives](https://github.com/condolent/Better-Warden/wiki/API:-Natives)
+  * [Variables](https://github.com/condolent/Better-Warden/wiki/API:-Variables)
