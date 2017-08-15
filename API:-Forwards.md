@@ -23,7 +23,7 @@
 		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
 		</td>
 		<td colspan="1"><b><sub>Returns</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
 		</td>
 	</tr>
 </table>
