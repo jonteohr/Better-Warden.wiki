@@ -19,11 +19,11 @@
 		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when the current warden dies.</p></sub></td>
 	</tr>
 	<tr>
-		<td colspan="1"><b><sub>Parameters</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
-		</td>
-		<td colspan="1"><b><sub>Returns</sub></b><br>
-		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
+		<td colspan="2"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>int CLIENT</kbd> - Client index
 		</td>
 	</tr>
 </table>
+
+### Example
+> `public void OnWardenDeath(int client);`
