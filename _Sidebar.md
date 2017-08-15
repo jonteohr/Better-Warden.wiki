@@ -3,6 +3,6 @@
 - [Compiling](#)
 
 * **API**
-  * [Forwards](API:-Forwards)
+  * [Forwards](API-Forwards)
   * [Natives](#)
   * [Variables](#)
