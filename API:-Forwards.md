@@ -187,3 +187,25 @@
 >```
 >public void OnEventDayAborted();
 >```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="OnHnsOver">OnHnsOver</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when Hide and Seek is won.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```
+>public void OnHnsOver();
+>```
