@@ -16,7 +16,7 @@
 * [ClientHasFreeday](#ClientHasFreeday)
 * [GiveClientFreeday](#GiveClientFreeday)
 * [RemoveClientFreeday](#RemoveClientFreeday)
-* [SetClientBeacon](#SetClientBeacon)
+* [SetClientBeacon](#SetClientBeacon) _(Work in Progress)_
 
 ***
 
