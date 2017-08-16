@@ -5,6 +5,7 @@
 * [RemoveWarden](#RemoveWarden)
 * [GetCurrentWarden](#GetCurrentWarden)
 * [GetTeamAliveClientCount](#GetTeamAliveClientCount)
+* [IsClientWardenAdmin](#IsClientWardenAdmin)
 
 **cmenu.inc**
 * [IsEventDayActive](#IsEventDayActive)
@@ -161,6 +162,32 @@
 >```sourcepawn
 >public void OnMapStart() {
 >	int team1 = GetTeamAliveClientCount(CS_TEAM_T);
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="IsClientWardenAdmin">IsClientWardenAdmin</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Checks if the client is a Better Warden admin</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If yes
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>public Action command(int client, int args) {
+>	if(!IsClientWardenAdmin(client)) {
+>		return Plugin_Handled;
+>	}
 >}
 >```
 
