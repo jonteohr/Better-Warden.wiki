@@ -78,8 +78,8 @@
 
 >#### Example
 >```sourcepawn
->public void OnWardenCreatedByAdmin(int client) {
->	PrintToChatAll("New warden!!!");
+>public void OnWardenCreatedByAdmin(int admin, int client) {
+>	PrintToChatAll("%N made %N the warden!", admin, client);
 >}
 >```
 
