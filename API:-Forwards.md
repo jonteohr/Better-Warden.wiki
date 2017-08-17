@@ -1,6 +1,7 @@
 **betterwarden.inc**
 * [OnWardenDeath](#OnWardenDeath)
 * [OnWardenCreated](#OnWardenCreated)
+* [OnWardenCreatedByAdmin](#OnWardenCreatedByAdmin)
 * [OnWardenDisconnect](#OnWardenDisconnect)
 * [OnWardenRetire](#OnWardenRetire)
 * [OnAdminRemoveWarden](#OnAdminRemoveWarden)
@@ -55,6 +56,31 @@
 >#### Example
 >```sourcepawn
 >public void OnWardenCreated(int client);
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="OnWardenCreatedByAdmin">OnWardenCreatedByAdmin</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when an admin sets a warden.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>int ADMIN</kbd> - Admin client index<br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>int CLIENT</kbd> - Client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>public void OnWardenCreatedByAdmin(int client) {
+>	PrintToChatAll("New warden!!!");
+>}
 >```
 
 <table border="1px">
