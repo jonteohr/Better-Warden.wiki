@@ -6,7 +6,7 @@
 * [OnWardenRetire](#OnWardenRetire)
 * [OnAdminRemoveWarden](#OnAdminRemoveWarden)
 
-**cmenu.inc**
+**wardenmenu.inc**
 * [OnCMenuOpened](#OnCMenuOpened)
 * [OnEventDayCreated](#OnEventDayCreated)
 * [OnEventDayAborted](#OnEventDayAborted)
