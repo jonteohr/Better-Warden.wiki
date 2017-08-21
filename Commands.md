@@ -8,7 +8,7 @@ _sm_retire_ - Retire as warden.
 _sm_open_ - Open cell doors.  
 _sm_noblock_ - Toggle noblock.  
 
-**CMenu**  
+**Warden Menu**  
 _sm_cmenu_ - Base command to open the menu.  
 _sm_wmenu_ - Base command to open the menu.  
 _sm_days_ - Base command to open the event days menu.
@@ -20,5 +20,5 @@ _sm_unwarden_ - Removes the current warden.
 _sm_sw <client>_ - Sets the specified client as the warden.  
 _sm_setwarden <client_ - Sets the specified client as the warden.
 
-**CMenu**  
+**Warden Menu**  
 _sm_abortgames_ - Aborts all current event games.
