@@ -3,7 +3,7 @@
 		<th width="1%" colspan="2"><img src="http://i.imgur.com/WXfuF5Y.png" width="520px"></th>
 	</tr>
 	<tr>
-		<td colspan="1" width="10%"><abbr title="Better Warden"><b>BW</b></abbr></td>
+		<td colspan="1" width="10%" valign="top"><abbr title="Better Warden"><b>BW</b></abbr></td>
 		<td colspan="1">
 			<ul>
 				<li><a href="https://github.com/condolent/Better-Warden/blob/master/README.md">README</a></li>
@@ -14,7 +14,7 @@
 		</td>
 	</tr>
 	<tr>
-		<td colspan="1"><abbr title="Application Programming Interface"><b>API</b></abbr></td>
+		<td colspan="1" valign="top"><abbr title="Application Programming Interface"><b>API</b></abbr></td>
 		<td colspan="1">
 			<ul>
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/API:-Forwards">Forwards</a></li>
