@@ -7,7 +7,7 @@
 * [GetTeamAliveClientCount](#GetTeamAliveClientCount)
 * [IsClientWardenAdmin](#IsClientWardenAdmin)
 
-**cmenu.inc**
+**wardenmenu.inc**
 * [IsEventDayActive](#IsEventDayActive)
 * [IsHnsActive](#IsHnsActive)
 * [IsGravFreedayActive](#IsGravFreedayActive)
