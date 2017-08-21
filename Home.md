@@ -1,3 +1,3 @@
 Welcome to the Better-Warden wiki!
 
-_This is a work in progress.._
+Navigate to what information you need help with via the menu to the left!
