@@ -1,6 +1,6 @@
 <table border="1px">
 	<tr>
-		<th width="1%" colspan="2"><img src="http://i.imgur.com/WXfuF5Y.png" width="620px"></th>
+		<th width="1%" colspan="2"><img src="http://i.imgur.com/WXfuF5Y.png"></th>
 	</tr>
 	<tr>
 		<td colspan="1" width="10%" valign="top"><abbr title="Better Warden"><b>BW</b></abbr></td>
