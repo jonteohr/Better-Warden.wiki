@@ -1,3 +1,26 @@
-Welcome to the Better-Warden wiki!
-
-Navigate to what information you need help with via the menu to the right!
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><img src="http://i.imgur.com/WXfuF5Y.png" width="520px"></th>
+	</tr>
+	<tr>
+		<td colspan="1"><abbr title="Better Warden"><b>BW</b></abbr></td>
+		<td colspan="1">
+			<ul>
+				<li><a href="https://github.com/condolent/Better-Warden/blob/master/README.md">README</a></li>
+				<li><a href="https://github.com/condolent/Better-Warden#installation">Installation</a></li>
+				<li><a href="https://github.com/condolent/Better-Warden/wiki/Compiling">Compiling</a></li>
+				<li><a href="https://github.com/condolent/Better-Warden/wiki/Commands">Commands</a></li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="1"><abbr title="Application Programming Interface"><b>API</b></abbr></td>
+		<td colspan="1">
+			<ul>
+				<li><a href="https://github.com/condolent/Better-Warden/wiki/API:-Forwards">Forwards</a></li>
+				<li><a href="https://github.com/condolent/Better-Warden/wiki/API:-Natives">Natives</a></li>
+				<li><a href="https://github.com/condolent/Better-Warden/wiki/API:-Variables">Variables</a></li>
+			</ul>
+		</td>
+	</tr>
+</table>
