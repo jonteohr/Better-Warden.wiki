@@ -19,7 +19,6 @@
 			<ul>
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/API:-Forwards">Forwards</a></li>
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/API:-Natives">Natives</a></li>
-				<li><a href="https://github.com/condolent/Better-Warden/wiki/API:-Variables">Variables</a></li>
 			</ul>
 		</td>
 	</tr>
