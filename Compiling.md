@@ -5,7 +5,7 @@ Changing any of the 3rd party includes might prevent you from compiling successf
 All the include-files are located [over here](https://github.com/condolent/Better-Warden/tree/master/addons/sourcemod/scripting/include)
 
 # Compiling
-Once you have all the includes in your `/addons/sourcemod/scripting/include` folder, you can compile the plugin like normal.
+Once you have all the includes in your `/addons/sourcemod/scripting/include` folder, you can compile the plugin(s) via the batch script followed in this repo named `compile-betterwarden.bat`. Simply run that script and if there were no errors; the plugins will be compiled and located inside `/addons/sourcemod/plugins/BetterWarden/`.
 
 # Errors / Warnings
 When compiling, you will most likely receive `1` warning from `betterwarden.sp`. This will probably be as below:
