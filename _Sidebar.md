@@ -2,7 +2,7 @@
 - [Installation](https://github.com/condolent/Better-Warden#installation)
 - [Compiling](Compiling)
 - [Commands](Commands)
-- ~~[Event Days](Event-Days)~~
+- ~~[Games](Games)~~
 
 * **[API](API)**
   * [Forwards](https://github.com/condolent/Better-Warden/wiki/API:-Forwards)
