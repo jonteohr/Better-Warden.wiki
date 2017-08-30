@@ -10,6 +10,7 @@
 				<li><a href="https://github.com/condolent/Better-Warden#installation">Installation</a></li>
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/Compiling">Compiling</a></li>
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/Commands">Commands</a></li>
+				<li><a href="https://github.com/condolent/Better-Warden/wiki/Games">Games</a></li>
 			</ul>
 		</td>
 	</tr>
