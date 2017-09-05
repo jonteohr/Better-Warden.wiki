@@ -17,8 +17,8 @@ _sm_days_ - Base command to open the event days menu.
 **Better Warden**  
 _sm_uw_ - Removes the current warden.  
 _sm_unwarden_ - Removes the current warden.  
-_sm_sw <client>_ - Sets the specified client as the warden.  
-_sm_setwarden <client_ - Sets the specified client as the warden.
+_sm_sw [name]_ - Sets the specified client as the warden.  
+_sm_setwarden [name]_ - Sets the specified client as the warden.
 
 **Warden Menu**  
 _sm_abortgames_ - Aborts all current event games.
