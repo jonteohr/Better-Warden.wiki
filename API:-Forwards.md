@@ -5,6 +5,7 @@
 * [OnWardenDisconnect](#OnWardenDisconnect)
 * [OnWardenRetire](#OnWardenRetire)
 * [OnAdminRemoveWarden](#OnAdminRemoveWarden)
+* [OnWardenRemoved](#OnWardenRemoved)
 
 **wardenmenu.inc**
 * [OnCMenuOpened](#OnCMenuOpened)
@@ -148,6 +149,28 @@
 >#### Example
 >```sourcepawn
 >public void OnAdminRemoveWarden(int client);
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="OnWardenRemoved">OnWardenRemoved</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Called when a warden is removed in any way.</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>int CLIENT</kbd> - Warden client index
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+>public void OnWardenRemoved(int client);
 >```
 
 <table border="1px">
