@@ -136,8 +136,9 @@
 
 >#### Example
 >```sourcepawn
->public void OnWardenCreated(int client) {
+>public fetchWarden() {
 >	int warden = GetCurrentWarden();
+>	return warden;
 >}
 >```
 
