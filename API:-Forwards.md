@@ -34,7 +34,10 @@
 
 >#### Example
 >```sourcepawn
->public void OnWardenDeath(int client);
+>public void OnWardenDeath(int client) {
+>	if(GetClientTeam(client) != CS_TEAM_CT)
+>		MyFunction();
+>}
 >```
 
 <table border="1px">
@@ -56,7 +59,10 @@
 
 >#### Example
 >```sourcepawn
->public void OnWardenCreated(int client);
+>public void OnWardenCreated(int client) {
+>	if(!IsPlayerAlive(client))
+>		ForcePlayerSuicide(client);
+>}
 >```
 
 <table border="1px">
@@ -103,7 +109,9 @@
 
 >#### Example
 >```sourcepawn
->public void OnWardenDisconnect(int client);
+>public void OnWardenDisconnect(int client) {
+>	PrintToChatAll("The warden has disconnected..");
+>}
 >```
 
 <table border="1px">
@@ -125,7 +133,9 @@
 
 >#### Example
 >```sourcepawn
->public void OnWardenRetire(int client);
+>public void OnWardenRetire(int client) {
+>	PrintToChatAll("Warden has retired!");
+>}
 >```
 
 <table border="1px">
@@ -148,7 +158,9 @@
 
 >#### Example
 >```sourcepawn
->public void OnAdminRemoveWarden(int client);
+>public void OnAdminRemoveWarden(int client) {
+>	ForcePlayerSuicide(client);
+>}
 >```
 
 <table border="1px">
@@ -170,7 +182,9 @@
 
 >#### Example
 >```sourcepawn
->public void OnWardenRemoved(int client);
+>public void OnWardenRemoved(int client) {
+>	SlapPlayer(client, 0, true);
+>}
 >```
 
 <table border="1px">
@@ -192,7 +206,9 @@
 
 >#### Example
 >```sourcepawn
->public void OnCMenuOpened(int client);
+>public void OnCMenuOpened(int client) {
+>	PrintToChat(client, "You opened the menu.. Good job!");
+>}
 >```
 
 <table border="1px">
@@ -214,7 +230,10 @@
 
 >#### Example
 >```sourcepawn
->public void OnEventDayCreated();
+>public void OnEventDayCreated() {
+>	if(IsWarActive)
+>		PrintToChatAll("Warden executed warday!");
+>}
 >```
 
 <table border="1px">
@@ -236,7 +255,9 @@
 
 >#### Example
 >```sourcepawn
->public void OnEventDayAborted();
+>public void OnEventDayAborted() {
+>	RemoveWarden();
+>}
 >```
 
 <table border="1px">
@@ -258,5 +279,7 @@
 
 >#### Example
 >```sourcepawn
->public void OnHnsOver();
+>public void OnHnsOver() {
+>	PrintToChatAll("HnS is now over");
+>}
 >```
