@@ -435,7 +435,7 @@
 
 >#### Example
 >```sourcepawn
-public void OnMapStart() {
+>public void OnMapStart() {
 >	ExecWarday();
 >}
 >```
