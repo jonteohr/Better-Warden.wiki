@@ -158,7 +158,7 @@
 
 >#### Example
 >```sourcepawn
->public void OnAdminRemoveWarden(int client) {
+>public void OnAdminRemoveWarden(int admin, int client) {
 >	ForcePlayerSuicide(client);
 >}
 >```
