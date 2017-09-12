@@ -17,6 +17,10 @@
 * [GiveClientFreeday](#GiveClientFreeday)
 * [RemoveClientFreeday](#RemoveClientFreeday)
 * [SetClientBeacon](#SetClientBeacon)
+* [ExecWarday](#ExecWarday)
+* [ExecFreeday](#ExecFreeday)
+* [ExecHnS](#ExecHnS)
+* [ExecGravday](#ExecGravday)
 
 ***
 
@@ -409,5 +413,29 @@
 >int client;
 >if(ClientHasFreeday(client)) {
 >	SetClientBeacon(client, true);
+>}
+>```
+
+<table border="1px">
+	<tr>
+		<th width="1%" colspan="2"><a name="ExecWarday">ExecWarday</a></th>
+	</tr>
+	<tr>
+		<td style="text-align:center;" colspan="2"><sub><p align="center">Executes a warday. This will execute whether or not a game is already running. Make sure to check before with IsEventDayActive()!</p></sub></td>
+	</tr>
+	<tr>
+		<td colspan="1"><b><sub>Parameters</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;Nothing
+		</td>
+		<td colspan="1"><b><sub>Returns</sub></b><br>
+		&nbsp;&nbsp;&nbsp;&nbsp;<kbd>TRUE</kbd> - If successful
+		</td>
+	</tr>
+</table>
+
+>#### Example
+>```sourcepawn
+public void OnMapStart() {
+>	ExecWarday();
 >}
 >```
