@@ -7,6 +7,7 @@ _sm_rw_ - Retire as warden.
 _sm_retire_ - Retire as warden.  
 _sm_open_ - Open cell doors.  
 _sm_noblock_ - Toggle noblock.  
+_sm_nolr_ - Disable/Enable LR for the round.  
 
 **Warden Menu**  
 _sm_cmenu_ - Base command to open the menu.  
