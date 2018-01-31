@@ -6,7 +6,7 @@
 * [BetterWarden - Vote Day](#betterwarden---vote-day-add-on) <sup>Add-On!</sup>
 * [BetterWarden - Wild West](#betterwarden---wild-west-add-on) <sup>Add-On!</sup>
 * [BetterWarden - Zombie](#betterwarden---zombie-add-on) <sup>Add-On!</sup>
-* [BetterWarden - Zombie](#betterwarden---gangs-add-on) <sup>Add-On!</sup>
+* [BetterWarden - Gangs](#betterwarden---gangs-add-on) <sup>Add-On!</sup>
 
 ***
 
