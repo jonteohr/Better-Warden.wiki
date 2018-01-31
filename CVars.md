@@ -1,11 +1,11 @@
 ### Index
 * [BetterWarden - Core](#betterwarden---core)
 * [BetterWarden - Menu](#betterwarden---menu)
-* [BetterWarden - Core](#betterwarden---catch-add-on)
-* [BetterWarden - Core](#betterwarden---models-add-on)
-* [BetterWarden - Core](#betterwarden---vote-day-add-on)
-* [BetterWarden - Core](#betterwarden---wild-west-add-on)
-* [BetterWarden - Core](#betterwarden---zombie-add-on)
+* [BetterWarden - Catch](#betterwarden---catch-add-on) <sup>Add-On!</sup>
+* [BetterWarden - Models](#betterwarden---models-add-on) <sup>Add-On!</sup>
+* [BetterWarden - Vote Day](#betterwarden---vote-day-add-on) <sup>Add-On!</sup>
+* [BetterWarden - Wild West](#betterwarden---wild-west-add-on) <sup>Add-On!</sup>
+* [BetterWarden - Zombie](#betterwarden---zombie-add-on) <sup>Add-On!</sup>
 
 ***
 
