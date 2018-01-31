@@ -1,5 +1,5 @@
 ### Index
-* [BetterWarden - Core](#BetterWarden---Core)
+* [BetterWarden - Core](#betterwarden---core)
 
 ***
 
