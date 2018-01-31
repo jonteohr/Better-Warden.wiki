@@ -11,6 +11,7 @@
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/Compiling">Compiling</a></li>
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/Commands">Commands</a></li>
 				<li><a href="https://github.com/condolent/Better-Warden/wiki/Games">Games</a></li>
+				<li><a href="https://github.com/condolent/Better-Warden/wiki/CVars">CVars</a></li>
 			</ul>
 		</td>
 	</tr>
