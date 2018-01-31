@@ -6,6 +6,7 @@
 * [BetterWarden - Vote Day](#betterwarden---vote-day-add-on) <sup>Add-On!</sup>
 * [BetterWarden - Wild West](#betterwarden---wild-west-add-on) <sup>Add-On!</sup>
 * [BetterWarden - Zombie](#betterwarden---zombie-add-on) <sup>Add-On!</sup>
+* [BetterWarden - Zombie](#betterwarden---gangs-add-on) <sup>Add-On!</sup>
 
 ***
 
@@ -89,3 +90,15 @@
 |:------------|:-------:|:--------------|
 |`sm_warden_zombie_swapback`|**1**|In the round after a zombie round, swap back the CT's, that were infected, to Counter-Terrorists? 1 = Enable. 0 = Disable.|
 |`sm_warden_zombie_health`|**2000**|How much max-health should zombies have?|
+
+***
+
+## BetterWarden - Gangs <sup>Add-On!</sup>
+| ConVar      | Default | Description   |
+|:------------|:-------:|:--------------|
+|`sm_warden_gang_tside`|**1**|Only allow Terrorists to use Gang-functions? This is usually a good idea since CT can ghost via gang chat otherwise. 1= Enable. 0 = Disable|
+|`sm_warden_gang_chat`|**1**|Enable private gang chat channels? This is done by typing a % before the message in team-chat. 1 = Enable. 0 = Disable.|
+|`sm_warden_gang_chattag`|**1**|Show the player's gang name in chat before the name. 1 = Enable. 0 = Disable.|
+|`sm_warden_gang_clantag`|**1**|Show the player's gang name as a clan tag. 1 = Enable. 0 = Disable.|
+|`sm_warden_gang_clantag_timer`|**5**|This only matters if sm_warden_gang_clantag is set to 1! The amount of seconds the plugin should check a clients tag. You only really need to modify this if you have another plugin conflicting.|
+|`sm_warden_gang_ownerinvite`|**1**|Only allow the owner to invite other players to the gang? 1 = Only owner can invite. 0 = Every member can invite.|
