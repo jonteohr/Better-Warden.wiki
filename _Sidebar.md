@@ -3,6 +3,7 @@
 - [Compiling](Compiling)
 - [Commands](Commands)
 - [Games](Games)
+- [CVars](CVars)
 
 * **[API](API)**
   * [Forwards](https://github.com/condolent/Better-Warden/wiki/API:-Forwards)
