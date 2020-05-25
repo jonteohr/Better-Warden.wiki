@@ -67,6 +67,7 @@
 |:------------|:-------:|:--------------|
 |`sm_warden_model`|**1**|Enable or disable the warden getting a player model.|
 |`sm_warden_deputy_model`|**0**|Give the other CT's a fitting model aswell?|
+|`sm_warden_prisoner_model`|**0**|Give all the T a prisoner model?|
 
 ***
 
